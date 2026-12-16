@@ -23,7 +23,7 @@ from ShrutixMusic.core.error_logger import (
 
 API_URL = os.environ.get("SHRUTI_API_URL", "https://api.shrutibots.in")
 
-API_KEY = os.environ.get("SHRUTI_API_KEY", "YOUR_API_KEY")  ## Get This API KEY FROM https://dash.shrutibots.in                                                    
+API_KEY = os.environ.get("SHRUTI_API_KEY", "ShrutiBotszkdLh2Fkn1TVwS1T3bnN")  ## Get This API KEY FROM https://dash.shrutibots.in                                                    
 
 DOWNLOAD_DIR = "downloads"
 
