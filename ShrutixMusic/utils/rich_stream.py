@@ -161,16 +161,16 @@ def _control_rows(_, chat_id, playing, styles, autoplay_on, end_style):
         ),
         types.InputRichBlockButtons(
             buttons=[
-                types.RichMessageButton(
-                    text=padded(_["RICH_BTN_QUEUE"].format(_queue_len(chat_id))),
-                    style=queue_style,
-                    callback_data=f"nowplaying_queue {chat_id}",
-                ),
-                types.RichMessageButton(
-                    text=padded(_["RICH_BTN_END_QUEUE"]),
-                    style=end_style,
-                    callback_data=f"ADMIN Stop|{chat_id}",
-                ),
+              #  types.RichMessageButton(
+                   # text=padded(_["RICH_BTN_QUEUE"].format(_queue_len(chat_id))),
+                   # style=queue_style,
+                  #  callback_data=f"nowplaying_queue {chat_id}",
+               # ),
+              #  types.RichMessageButton(
+                  #  text=padded(_["RICH_BTN_END_QUEUE"]),
+                   # style=end_style,
+                  #  callback_data=f"ADMIN Stop|{chat_id}",
+                #),
                 types.RichMessageButton(
                     text=padded(_["RICH_BTN_AUTOPLAY_ON"] if autoplay_on else _["RICH_BTN_AUTOPLAY_OFF"]),
                     style=toggle_style if autoplay_on else queue_style,
@@ -290,11 +290,11 @@ def _card_now_playing_blocks(_, caption_html, chat_id):
     table = types.InputRichBlockTable(
         cells=[
             [
-                _table_cell(types.RichTextBold(text=f"⏱ {small_caps(_['RICH_NP_DURATION'])}")),
+                _table_cell(types.RichTextBold(text=f"⏰ {small_caps(_['RICH_NP_DURATION'])}")),
                 _table_cell(types.RichTextCode(text=small_caps(_pretty_duration(duration)))),
             ],
             [
-                _table_cell(types.RichTextBold(text=f"🎧 {small_caps(_['RICH_NP_PLAYED_BY'])}")),
+                _table_cell(types.RichTextBold(text=f"🎙 {small_caps(_['RICH_NP_PLAYED_BY'])}")),
                 _table_cell(requester),
             ],
         ],
@@ -303,7 +303,7 @@ def _card_now_playing_blocks(_, caption_html, chat_id):
     )
     return [
         types.InputRichBlockSectionHeading(
-            text=types.RichTextBold(text=f"🎵 {small_caps(_['RICH_NOW_PLAYING'])}"),
+            text=types.RichTextBold(text=f"🖤 {small_caps(_['RICH_NOW_PLAYING'])}"),
             size=3,
         ),
         types.InputRichBlockPullQuotation(
